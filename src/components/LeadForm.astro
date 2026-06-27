@@ -39,7 +39,7 @@ const services = [
     const data = Object.fromEntries(formData.entries());
 
     // แทนที่ด้วย Production Webhook URL จาก n8n ของคุณ
-    await fetch('https://n8n.qv-test.com/webhook/dfce6068-c48b-43f8-a2d9-3c6c86728a8a', {
+    await fetch('http://localhost:5678/webhook/bb826dc3-b886-4a94-84db-bcf4a1869e11', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(data)
